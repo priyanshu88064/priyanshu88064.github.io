@@ -1,0 +1,4 @@
+# MTX Manager - Authorized Digital Sellers
+# Once your Google AdMob account is created, replace pub-XXXXXXXXXXXXXXXX with your actual AdMob Publisher ID.
+# (AdMob Console -> Settings -> Account -> Publisher ID: ca-app-pub-XXXXXXXXXXXXXXXX)
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
